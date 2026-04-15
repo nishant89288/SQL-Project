@@ -244,15 +244,6 @@ USE pizzahut;
 
 ---
 
-## 👤 Author
-
-**Nishant Kulkarni**
-📧 nishantkul571@gmail.com
-🔗 [LinkedIn](http://www.linkedin.com/in/nishant-kulkarni-271a7a313)
-🐙 [GitHub](https://github.com/nishant89288)
-
----
-
 ## 📌 Note on Dataset
 
 This project uses a publicly available pizza restaurant dataset for analytical and learning purposes. All insights and techniques demonstrated are applied to industry-representative data structures commonly found in restaurant operations and retail analytics.
